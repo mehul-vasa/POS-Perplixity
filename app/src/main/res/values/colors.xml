@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#F7C968</color>
+
+
+    <color name="textPrimary">#000</color>
+    <color name="textAccent">#f43d7a</color>
+    <color name="textLight">#fff</color>
+    <color name="text_gray">#C6474747</color>
+
+    <color name="transparent">#00F43D7A</color>
+    <color name="seperator">#c6d6d3d3</color>
+    <color name="seperatorDark">#C6474747</color>
+    <color name="darkGray">#aaa</color>
+
+
+    <color name="drawerColour">#FFF</color>
+
+    <color name="hint">#808080</color>
+    <color name="white">#fff</color>
+    <color name="offWhite">#f2f3f4</color>
+    <!--    <color name="offWhite">#F9F9F9</color>-->
+
+    <color name="backArrow">#000</color>
+
+    <color name="green">#66aa18</color>
+
+    <color name="yellow">#ffc632</color>
+    <color name="gray">#c6d6d3d3</color>
+    <color name="editTextBox">#c6d6d3d3</color>
+
+    <color name="tagsBackground">#C6E6E1E1</color>
+    <color name="bottomNav">#F5F5FF</color>
+
+    <color name="statusGreen">#497812</color>
+    <color name="statusRed">#A61818</color>
+
+    <color name="statusYellow">#959509</color>
+
+    <color name="pinIndicator">#6E6C6C</color>
+
+    <color name="graph1">#28A7BD</color>
+    <color name="graph2">#6B38BC</color>
+
+</resources>

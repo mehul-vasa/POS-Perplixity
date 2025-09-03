@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/saleAdapter_headerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="1.10"
+        android:padding="10dp"
+        >
+
+        <TextView
+            android:id="@+id/saleAdapter_productNameTV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/SecondaryText"
+            android:layout_weight="0.75"
+            android:gravity="start"
+            tools:text="September"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.35"
+            android:weightSum="2"
+            >
+
+            <TextView
+                android:id="@+id/saleAdapter_cyProductQtyTV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/SecondaryText"
+                android:layout_weight="1"
+                android:gravity="center"
+                tools:text="1"
+                />
+
+            <TextView
+                android:id="@+id/saleAdapter_pyProductQtyTV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/SecondaryText"
+                android:layout_weight="1"
+                android:gravity="center"
+                tools:text="1"
+                />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/seperator"
+        />
+
+</LinearLayout>
+
+

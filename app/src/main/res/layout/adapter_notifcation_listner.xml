@@ -1,0 +1,47 @@
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    android:background="@color/colorAccent"
+    android:padding="10dp"
+    >
+
+    <LinearLayout
+        android:id="@+id/adapter_notification_viewHolder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="1"
+        android:gravity="center"
+        android:padding="5dp"
+        >
+
+        <TextView
+            android:id="@+id/adapter_notification_sourceNameTV"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:textSize="@dimen/primaryText"
+            android:textColor="@color/textPrimary"
+            tools:text="source name here"
+            android:gravity="center_vertical"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_weight="1"
+            />
+
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/ic_forward_round"
+            app:tint="@color/textPrimary"
+            />
+
+
+    </LinearLayout>
+
+
+
+</androidx.cardview.widget.CardView>

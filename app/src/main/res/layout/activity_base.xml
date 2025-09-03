@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BaseActivity"
+    android:orientation="vertical"
+    >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/colorPrimary"
+        >
+
+        <!-- TITLE -->
+        <LinearLayout
+            android:id="@+id/baseActivity_titleLay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            >
+
+            <ImageView
+                android:id="@+id/baseActivity_backBtn"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_back"
+                android:padding="15dp"
+                />
+
+            <ImageView
+                android:id="@+id/baseActivity_logoutBtn"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_back"
+                android:padding="15dp"
+                android:visibility="gone"
+                app:tint="@color/white"
+                />
+
+            <TextView
+                android:id="@+id/baseActivity_titleTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/heading"
+                android:layout_marginStart="10dp"
+                android:textColor="@color/textLight"
+                android:layout_gravity="center_vertical"
+                tools:text="Title Here"
+                />
+
+        </LinearLayout>
+        <!-- TITLE -->
+
+        <!-- DATE -->
+        <LinearLayout
+            android:id="@+id/baseActivity_dateLay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:visibility="gone"
+            >
+
+            <ImageView
+                android:id="@+id/baseActivity_previousDateBtn"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_backward_round"
+                app:tint="@color/white"
+                android:padding="10dp"
+                android:visibility="gone"
+                />
+
+            <TextView
+                android:id="@+id/baseActivity_dateTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/heading"
+                android:layout_marginStart="10dp"
+                android:textColor="@color/textLight"
+                />
+
+            <ImageView
+                android:id="@+id/baseActivity_nextDateBtn"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_backward_round"
+                app:tint="@color/white"
+                android:padding="10dp"
+                android:rotation="180"
+                android:visibility="gone"
+                />
+
+        </LinearLayout>
+        <!-- DATE -->
+
+        <!-- POS - FILTER OPTIONS -->
+        <LinearLayout
+            android:id="@+id/baseActivity_menuBtn"
+            android:layout_width="110dp"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:gravity="center_vertical|end"
+            android:visibility="gone"
+            >
+
+            <TextView
+                android:id="@+id/baseActivity_filterNameTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/allProducts"
+                android:textColor="@color/textLight"
+                android:textSize="@dimen/secondaryText"
+                />
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_down_arrow"
+                app:tint="@color/textLight" />
+
+        </LinearLayout>
+        <!-- POS - FILTER OPTIONS -->
+
+        <!-- MASTER - SYNC BTN -->
+        <LinearLayout
+            android:id="@+id/baseActivity_syncBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentEnd="true"
+            android:gravity="center"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="10dp"
+            android:visibility="gone"
+            >
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_sync"
+                app:tint="@color/white"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/textLight"
+                android:text="@string/syncData"
+                style="@style/SecondaryText"
+                />
+
+        </LinearLayout>
+        <!-- MASTER - SYNC BTN -->
+
+        <ImageView
+            android:id="@+id/baseActivity_settingsBtn"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/ic_settings"
+            android:padding="15dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:visibility="gone"
+            app:tint="@color/textLight" />
+
+        <ImageView
+            android:id="@+id/baseActivity_addBtn"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/ic_add_fill"
+            android:padding="10dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:visibility="gone"
+            app:tint="@color/textLight" />
+
+        <ImageView
+            android:id="@+id/baseActivity_pdfBtn"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/ic_pdf"
+            android:padding="10dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:visibility="gone"
+            app:tint="@color/textLight" />
+
+        <ImageView
+            android:id="@+id/baseActivity_printBtn"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/ic_printer"
+            android:padding="10dp"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@id/baseActivity_pdfBtn"
+            android:visibility="gone"
+            app:tint="@color/textLight" />
+
+        <ImageView
+            android:id="@+id/baseActivity_editBtn"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/ic_edit"
+            android:padding="10dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:visibility="gone"
+            app:tint="@color/textLight" />
+
+        <ImageView
+            android:id="@+id/baseActivity_searchBtn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_search"
+            android:padding="10dp"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@id/baseActivity_calenderBtn"
+            android:visibility="gone"
+            app:tint="@color/textLight" />
+
+        <ImageView
+            android:id="@+id/baseActivity_calenderBtn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_calendar"
+            android:padding="10dp"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@id/baseActivity_quickSaleBtn"
+            android:visibility="gone"
+            app:tint="@color/textLight" />
+
+        <ImageView
+            android:id="@+id/baseActivity_quickSaleBtn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_barcode"
+            android:padding="10dp"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@id/baseActivity_menuBtn"
+            android:visibility="gone"
+            app:tint="@color/textLight" />
+
+        <ImageView
+            android:id="@+id/baseActivity_barcodeBtn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_barcode_scanner"
+            android:padding="10dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:visibility="gone"
+            app:tint="@color/textLight" />
+
+
+
+
+    </RelativeLayout>
+
+    <FrameLayout
+        android:id="@+id/baseActivity_frame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        />
+
+</LinearLayout>

@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    >
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/sale_footer"
+        android:fillViewport="true">
+
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_above="@id/sale_footer"
+        >
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+
+            <com.journeyapps.barcodescanner.DecoratedBarcodeView
+                android:id="@+id/barcode_scanner"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginBottom="20dp"
+                app:zxing_preview_scaling_strategy="centerCrop"
+                >
+
+            </com.journeyapps.barcodescanner.DecoratedBarcodeView>
+
+            <ImageView
+                android:id="@+id/barcode_scanner_flashBtn"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_toStartOf="@id/barcode_scanner_barcodeBtn"
+                android:layout_margin="5dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_flash_off"
+                android:padding="8dp"
+                />
+
+            <ImageView
+                android:id="@+id/barcode_scanner_barcodeBtn"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_alignParentEnd="true"
+                android:layout_margin="5dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_barcode_scanner"
+                android:padding="8dp"
+                app:tint="@color/white"
+                />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+
+            >
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/colorAccent"
+                android:layout_centerInParent="true"
+                android:alpha="0.2"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/productDetails"
+                android:textSize="@dimen/primaryText"
+                android:textColor="@color/colorAccent"
+                android:background="#fafafa"
+                android:paddingStart="5dp"
+                android:paddingEnd="5dp"
+                />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:weightSum="2"
+            android:orientation="horizontal"
+            >
+
+            <AutoCompleteTextView
+                android:id="@+id/sale_productET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@color/editTextBox"
+                android:hint="@string/productName"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textSize="@dimen/secondaryText"
+                android:layout_weight="0.40"
+                android:layout_margin="5dp"
+                />
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/sale_productQtyET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="@string/quantity"
+                android:textSize="@dimen/secondaryText"
+                android:inputType="number"
+                android:background="@color/editTextBox"
+                android:layout_weight="0.70"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:layout_margin="5dp"
+                />
+
+            <ImageView
+                android:id="@+id/sale_addItemBtn"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:padding="10dp"
+                android:src="@drawable/ic_add"
+                app:tint="@color/textPrimary"
+                android:contentDescription="@string/icon"
+                android:layout_weight="0.90"
+                />
+
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/sale_cartItemLV"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="20dp"
+            />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            >
+
+            <CheckBox
+                android:id="@+id/sale_approvalCB"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/approval"
+                android:layout_marginEnd="30dp"
+                />
+
+
+            <CheckBox
+                android:id="@+id/sale_deleteCB"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/deleteProduct"
+                />
+
+            <EditText
+                android:id="@+id/sale_checkboxErrorView"
+                android:background="@color/transparent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:autofillHints=""
+                android:hint="@string/empty"
+                android:inputType="text" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+
+    <LinearLayout
+        android:id="@+id/sale_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorPrimary"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true"
+        >
+
+        <EditText
+            android:layout_width="100dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:visibility="gone"
+            />
+
+        <LinearLayout
+            android:id="@+id/sale_customerLay"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/sale_customerNameTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/walk_in"
+                android:textAllCaps="true"
+                android:textColor="@color/textLight"
+                android:textSize="@dimen/primaryText" />
+
+            <TextView
+                android:id="@+id/sale_customerPhoneTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAllCaps="true"
+                android:textColor="@color/textLight"
+                android:textSize="@dimen/secondaryText"
+                tools:text="+91 9876543210" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="@color/seperator"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            />
+
+        <RelativeLayout
+            android:id="@+id/sale_saleBtn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_gravity="center_vertical"
+            android:padding="10dp"
+            >
+
+            <TextView
+                android:id="@+id/pos_totalHeadTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sale"
+                android:textSize="@dimen/primaryText"
+                android:textStyle="bold"
+                android:textColor="@color/textLight"
+                android:textAllCaps="true"
+                android:layout_centerVertical="true"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/pos_totalHeadTV"
+                android:orientation="vertical"
+                android:layout_marginStart="20dp"
+                >
+
+                <TextView
+                    android:id="@+id/sale_totalAmtTV"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="200 Rs."
+                    android:textSize="@dimen/secondaryText"
+                    android:textColor="@color/textLight"
+                    android:textAllCaps="true"
+                    />
+
+                <TextView
+                    android:id="@+id/sale_totalQtyTV"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="2 Items"
+                    android:textSize="@dimen/secondaryText"
+                    android:textColor="@color/textLight"
+                    android:textAllCaps="true"
+                    />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+        <!--        <RelativeLayout-->
+        <!--            android:id="@+id/pos_printBtn"-->
+        <!--            android:layout_width="wrap_content"-->
+        <!--            android:layout_height="match_parent"-->
+        <!--            android:layout_weight=".15"-->
+        <!--            android:visibility="visible"-->
+        <!--            >-->
+
+        <!--            <ImageView-->
+        <!--                android:layout_width="wrap_content"-->
+        <!--                android:layout_height="match_parent"-->
+        <!--                android:layout_centerInParent="true"-->
+        <!--                android:src="@drawable/ic_printer"-->
+        <!--                app:tint="@color/textLight" />-->
+
+        <!--        </RelativeLayout>-->
+
+
+    </LinearLayout>
+
+
+</RelativeLayout>

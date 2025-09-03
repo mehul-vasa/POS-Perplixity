@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="jumboHeading">20sp</dimen>
+    <dimen name="heading">20sp</dimen>
+    <dimen name="primaryText">18sp</dimen>
+    <dimen name="secondaryText">14sp</dimen>
+    <dimen name="smallText">12sp</dimen>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+
+    <dimen name="universalPadding">30dp</dimen>
+    <dimen name="elementSpacing">10dp</dimen>
+
+    <dimen name="card_top">10dp</dimen>
+    <dimen name="card_bottom">10dp</dimen>
+    <dimen name="card_start">0dp</dimen>
+    <dimen name="card_end">00dp</dimen>
+
+    <dimen name="bottom_sheet_peek_height">50%</dimen>
+
+
+<!--    PIN-->
+    <dimen name="default_text_size">16sp</dimen>
+    <dimen name="default_button_size">60dp</dimen>
+    <dimen name="default_delete_button_size">16dp</dimen>
+    <dimen name="default_horizontal_spacing">32dp</dimen>
+    <dimen name="default_vertical_spacing">0dp</dimen>
+
+    <dimen name="default_dot_diameter">8dp</dimen>
+    <dimen name="default_dot_spacing">8dp</dimen>
+
+</resources>

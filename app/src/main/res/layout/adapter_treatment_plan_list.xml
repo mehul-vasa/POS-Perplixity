@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="@style/CustomCardView"
+    android:layout_margin="10dp"
+    android:padding="10dp"
+    android:id="@+id/treatmentListAdapter_viewHolder"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/treatmentListAdapter_patientImageIV"
+            android:layout_width="100dp"
+            android:layout_height="match_parent"
+            android:minHeight="130dp"
+            android:src="@drawable/placeholder_user"
+            android:padding="5dp"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            >
+
+            <TextView
+                android:id="@+id/treatmentListAdapter_patientNameTV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Patient Name Here"
+                style="@style/SecondaryText"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                />
+
+            <TextView
+                android:id="@+id/treatmentListAdapter_treatmentNameTV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Treatment Name Here"
+                style="@style/SecondaryText"
+                />
+
+            <TextView
+                android:id="@+id/treatmentListAdapter_treatmentDateTV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Started On"
+                style="@style/SecondaryText"
+                />
+
+            <TextView
+                android:id="@+id/treatmentListAdapter_treatmentFollowUpTV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Next Followup date"
+                style="@style/SecondaryText"
+                android:paddingBottom="5dp"
+                />
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</androidx.cardview.widget.CardView>

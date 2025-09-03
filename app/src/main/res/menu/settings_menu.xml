@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/settingsMenu_settings"
+        android:title="@string/notificationSettings"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/settingsMenu_copyDeviceId"
+        android:title="@string/copyDeviceId"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/settingsMenu_enterDeviceId"
+        android:title="@string/enterDeviceId"
+        app:showAsAction="never"
+        android:visible="false"/>
+
+</menu>

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".reports.SaleReport"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+
+        <RadioGroup
+            android:id="@+id/saleReport_filter_rg"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:isScrollContainer="true"
+            android:gravity="center"
+            >
+
+            <RadioButton
+                android:id="@+id/saleReport_filter_weekRB"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@drawable/tag_selector"
+                android:button="@null"
+                android:gravity="center"
+                android:text="@string/oneW"
+                android:textSize="@dimen/smallText"
+                android:textColor="@drawable/tag_selector_text"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                />
+
+            <RadioButton
+                android:id="@+id/saleReport_filter_MonthRB"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/tag_selector"
+                android:button="@null"
+                android:gravity="center"
+                android:text="@string/oneM"
+                android:textColor="@drawable/tag_selector_text"
+                android:textSize="@dimen/smallText" />
+
+            <RadioButton
+                android:id="@+id/saleReport_filter_threeMonthRB"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@drawable/tag_selector"
+                android:button="@null"
+                android:gravity="center"
+                android:text="@string/threeM"
+                android:textSize="@dimen/smallText"
+                android:textColor="@drawable/tag_selector_text"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                />
+
+            <RadioButton
+                android:id="@+id/saleReport_filter_sixMonthRB"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@drawable/tag_selector"
+                android:button="@null"
+                android:gravity="center"
+                android:text="@string/sixM"
+                android:textSize="@dimen/smallText"
+                android:textColor="@drawable/tag_selector_text"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                />
+
+            <RadioButton
+                android:id="@+id/saleReport_filter_customRB"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@drawable/tag_selector"
+                android:button="@null"
+                android:gravity="center"
+                android:text="@string/custom"
+                android:textSize="@dimen/smallText"
+                android:textColor="@drawable/tag_selector_text"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                />
+
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/saleReport_dateTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="1 Jan - 7 Jan"
+            style="@style/SecondaryText"
+            android:layout_marginStart="@dimen/universalPadding"
+            android:layout_marginEnd="@dimen/universalPadding"
+            android:padding="5dp"
+            />
+
+        <TextView
+            android:id="@+id/saleReport_amountTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="125468"
+            style="@style/PrimaryText"
+            android:layout_marginStart="@dimen/universalPadding"
+            android:layout_marginEnd="@dimen/universalPadding"
+            />
+
+        <com.github.mikephil.charting.charts.PieChart
+            android:id="@+id/saleChart"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="@dimen/elementSpacing"
+            android:layout_marginStart="@dimen/universalPadding"
+            android:layout_marginEnd="@dimen/universalPadding"
+            />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@color/colorPrimary"
+            android:layout_marginTop="@dimen/universalPadding"
+            android:padding="10dp"
+            >
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/saleDetails"
+                style="@style/PrimaryText"
+                android:textColor="@color/textLight"
+                android:layout_marginStart="@dimen/elementSpacing"
+                />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/saleReport_detail_listView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_margin="@dimen/elementSpacing"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2"
+                >
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sNo"
+                    style="@style/SecondaryText"
+                    android:textStyle="bold"
+                    android:layout_weight="0.85"
+                    android:padding="5dp"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/employeeName"
+                    style="@style/SecondaryText"
+                    android:layout_weight="0.45"
+                    android:textStyle="bold"
+                    android:padding="5dp"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/qty"
+                    style="@style/SecondaryText"
+                    android:textStyle="bold"
+                    android:layout_weight="0.70"
+                    android:gravity="center"
+                    android:padding="5dp"
+                    />
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/saleReport_detailList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="true"
+                />
+
+        </LinearLayout>
+
+        <com.github.mikephil.charting.charts.PieChart
+            android:id="@+id/saleReport_detailChart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="500dp"
+            android:visibility="gone"
+
+            />
+
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

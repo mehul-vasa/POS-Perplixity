@@ -1,0 +1,69 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="fontFamily">@font/primary_font_family</item>
+    </style>
+
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+    <style name="PrimaryText">
+        <item name="android:textSize">@dimen/primaryText</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:padding">5dp</item>
+    </style>
+
+    <style name="SecondaryText">
+        <item name="android:textSize">@dimen/secondaryText</item>
+        <item name="android:textColor">@color/textPrimary</item>
+    </style>
+
+
+    <style name="NavTextAppearance" parent="AppTheme">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/textPrimary</item>
+    </style>
+
+    <style name="CustomCardView" parent="CardView">
+        <item name="cardCornerRadius">5dp</item>
+        <item name="android:layout_marginTop">@dimen/card_start</item>
+        <item name="android:layout_marginBottom">@dimen/card_bottom</item>
+        <item name="android:layout_marginStart">@dimen/card_start</item>
+        <item name="android:layout_marginEnd">@dimen/card_end</item>
+        <item name="android:elevation">4dp</item>
+        <item name="cardPreventCornerOverlap">true</item>
+    </style>
+
+    <style name="pinBtn" parent="Base.Widget.AppCompat.Button.Colored">
+        <item name="colorButtonNormal">@color/statusRed</item>
+        <item name="colorControlHighlight">@color/statusGreen</item>
+    </style>
+
+    <style name="AppBottomSheetDialogTheme" parent="Theme.Design.Light.BottomSheetDialog">
+        <!-- Customize your theme here -->
+        <item name="bottomSheetStyle">@style/AppModalStyle</item>
+    </style>
+
+    <style name="AppModalStyle" parent="Widget.Design.BottomSheet.Modal">
+        <!-- Customize your bottom sheet modal here -->
+        <item name="behavior_peekHeight">@dimen/bottom_sheet_peek_height</item>
+    </style>
+
+    <style name="CustomAlertDialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/date_picker_alert_background</item>
+    </style>
+
+    <style name="FullScreenDialog" parent="Theme.AppCompat.Dialog">
+<!--        <item name="android:windowBackground">@android:color/transparent</item>-->
+<!--        <item name="android:windowIsFloating">false</item>-->
+<!--        <item name="android:windowFullscreen">true</item>-->
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.5</item> <!-- Dim amount -->
+    </style>
+
+</resources>

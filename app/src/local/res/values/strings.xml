@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Stock Manager</string>
+    <!--    <string name="address">Koshte Gali, Barshi</string>-->
+    <!--    <string name="label_line_two">Whatsapp @ 9130100798</string>-->
+    <!--    <string name="label_line_three">GST No. : 27AFJPB231201ZT</string>-->
+
+    <string name="address">Your Address Here</string>
+    <string name="label_line_two">Whatsapp @ 9876543210</string>
+    <string name="label_line_three">GST No. : YOUR_GST_NO_HERE</string>
+
+</resources>

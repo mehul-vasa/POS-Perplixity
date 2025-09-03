@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".TreatmentAddPatients">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="30dp"
+        android:orientation="vertical"
+        android:layout_marginBottom="50dp"
+        >
+
+        <EditText
+            android:id="@+id/bottomSheet_addPatient_nameET"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/secondaryText"
+            android:padding="8dp"
+            android:background="@color/transparent"
+            android:inputType="textCapWords"
+            android:maxLines="1"
+            android:hint="@string/enterPatientName"
+            android:nextFocusDown="@id/bottomSheet_addPatient_contactET"
+            />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/seperator"
+            android:padding="5dp"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginTop="30dp"
+            >
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="1"
+                android:layout_marginEnd="5dp"
+                >
+
+                <EditText
+                    android:id="@+id/bottomSheet_addPatient_contactET"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/secondaryText"
+                    android:padding="8dp"
+                    android:background="@color/transparent"
+                    android:maxLines="1"
+                    android:hint="@string/enterContact"
+                    android:inputType="phone"
+                    android:nextFocusDown="@id/bottomSheet_addPatient_ageET"
+                    />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/seperator"
+                    android:padding="5dp"
+                    />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="1"
+                android:layout_marginStart="5dp"
+                >
+
+                <EditText
+                    android:id="@+id/bottomSheet_addPatient_ageET"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/secondaryText"
+                    android:padding="8dp"
+                    android:background="@color/transparent"
+                    android:maxLines="1"
+                    android:hint="@string/enterAge"
+                    android:inputType="phone"
+                    android:imeOptions="actionNext"
+                    />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/seperator"
+                    android:padding="5dp"
+                    />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <RadioGroup
+            android:id="@+id/bottomSheet_addPatient_genderRG"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="30dp"
+            >
+
+            <EditText
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/secondaryText"
+                android:padding="8dp"
+                android:background="@color/transparent"
+                android:inputType="text"
+                android:maxLines="1"
+                android:hint="@string/selectGender"
+                android:enabled="false"
+                android:layout_marginEnd="30dp"
+                />
+
+            <RadioButton
+                android:id="@+id/bottomSheet_addPatient_genderRG_maleRB"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/male"
+                android:layout_marginEnd="20dp"
+                android:textSize="@dimen/secondaryText"
+                android:textColor="@color/seperatorDark"
+                android:nextFocusDown="@id/bottomSheet_addPatient_spinnerET"
+                />
+
+            <RadioButton
+                android:id="@+id/bottomSheet_addPatient_genderRG_femaleRB"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/female"
+                android:textSize="@dimen/secondaryText"
+                android:textColor="@color/seperatorDark"
+                android:nextFocusDown="@id/bottomSheet_addPatient_spinnerET"
+                />
+
+
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginTop="30dp"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="1"
+                android:layout_marginEnd="5dp"
+                >
+
+                <EditText
+                    android:id="@+id/bottomSheet_addPatient_locationET"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:background="@color/transparent"
+                    android:hint="@string/patientLocation"
+                    android:paddingStart="10dp"
+                    android:inputType="textCapWords"
+                    android:paddingEnd="10dp"
+                    android:textSize="@dimen/secondaryText" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/seperator"
+                    android:padding="5dp"
+                    />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="1"
+                android:layout_marginStart="5dp"
+                >
+
+                <EditText
+                    android:id="@+id/bottomSheet_addPatient_durationET"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:background="@color/transparent"
+                    android:hint="@string/treatmentDuration"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:inputType="textCapWords|textPhonetic"
+                    android:textSize="@dimen/secondaryText" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/seperator"
+                    android:padding="5dp"
+                    />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="30dp"
+            android:weightSum="2"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="1"
+                android:layout_marginEnd="5dp"
+                >
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    >
+
+                    <EditText
+                        android:id="@+id/bottomSheet_addPatient_spinnerET"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="@dimen/secondaryText"
+                        android:padding="8dp"
+                        android:background="@color/transparent"
+                        android:inputType="none"
+                        android:maxLines="1"
+                        android:hint="@string/selectTreatment"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatSpinner
+                        android:id="@+id/bottomSheet_addPatient_categorySpinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="@dimen/secondaryText"
+                        android:padding="3dp"
+                        android:background="@color/transparent"
+                        android:inputType="text"
+                        android:maxLines="1"
+                        android:visibility="gone"
+                        />
+
+                </RelativeLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/seperator"
+                    android:padding="5dp"
+                    />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginStart="5dp"
+                android:layout_weight="1"
+                >
+
+                <EditText
+                    android:id="@+id/bottomSheet_addPatient_dateET"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/secondaryText"
+                    android:padding="8dp"
+                    android:background="@color/transparent"
+                    android:inputType="date"
+                    android:maxLines="1"
+                    android:hint="@string/selectStartDate"
+
+                    />
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/seperator"
+                    android:padding="5dp"
+                    />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="5dp"
+            android:layout_weight="1"
+            android:layout_marginTop="30dp"
+            >
+
+            <EditText
+                android:id="@+id/bottomSheet_addPatient_followupDateET"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/secondaryText"
+                android:padding="8dp"
+                android:background="@color/transparent"
+                android:inputType="date"
+                android:maxLines="1"
+                android:hint="@string/followupDate"
+
+                />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/seperator"
+                android:padding="5dp"
+                />
+
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/bottomSheet_addPatient_healthRemarkET"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:hint="@string/patientHealthCondition"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:textSize="@dimen/secondaryText"
+            android:minLines="3"
+            android:gravity="top"
+            android:padding="10dp"
+            android:autofillHints="@string/remark"
+            android:inputType="textMultiLine|textCapWords"
+            android:background="@drawable/text_area_border"
+            android:layout_marginTop="30dp"
+            />
+
+<!--        <EditText-->
+<!--            android:id="@+id/bottomSheet_addPatient_treatmentGivenET"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="80dp"-->
+<!--            android:hint="@string/treatmentGiven"-->
+<!--            android:paddingStart="10dp"-->
+<!--            android:paddingEnd="10dp"-->
+<!--            android:textSize="@dimen/secondaryText"-->
+<!--            android:minLines="3"-->
+<!--            android:gravity="top"-->
+<!--            android:padding="10dp"-->
+<!--            android:autofillHints="@string/remark"-->
+<!--            android:inputType="textMultiLine|textCapWords"-->
+<!--            android:background="@drawable/text_area_border"-->
+<!--            android:layout_marginTop="30dp"-->
+<!--            />-->
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/text_area_border"
+            >
+
+            <AutoCompleteTextView
+                android:id="@+id/bottomSheet_addPatient_productsGivenET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_toStartOf="@id/bottomSheet_addPatient_addProductsGivenBtn"
+                android:background="@color/transparent"
+                android:hint="@string/productsGiven"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:inputType="textCapWords"
+                android:textSize="@dimen/secondaryText" />
+
+            <ImageView
+                android:id="@+id/bottomSheet_addPatient_addProductsGivenBtn"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_alignParentEnd="true"
+                android:padding="15dp"
+                android:src="@drawable/ic_add"
+                app:tint="@color/textPrimary"
+                android:contentDescription="@string/icon"
+                />
+
+            <TableLayout
+                android:id="@+id/bottomSheet_addPatient_treatmentGivenTL"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:stretchColumns="*"
+                android:layout_below="@id/bottomSheet_addPatient_productsGivenET"
+                android:layout_marginTop="10dp"
+                android:visibility="gone"
+                android:padding="5dp"/>
+
+        </RelativeLayout>
+
+        <EditText
+            android:id="@+id/bottomSheet_addPatient_remarkET"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:hint="@string/remark"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:textSize="@dimen/secondaryText"
+            android:minLines="3"
+            android:gravity="top"
+            android:padding="10dp"
+            android:autofillHints="@string/remark"
+            android:inputType="textMultiLine|textCapWords"
+            android:background="@drawable/text_area_border"
+            android:layout_marginTop="30dp"
+            />
+
+        <EditText
+            android:id="@+id/bottomSheet_addPatient_patientRemarkET"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:hint="@string/enterPatientRemark"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:textSize="@dimen/secondaryText"
+            android:minLines="3"
+            android:gravity="top"
+            android:padding="10dp"
+            android:autofillHints="@string/remark"
+            android:inputType="textMultiLine|textCapWords"
+            android:background="@drawable/text_area_border"
+            android:layout_marginTop="30dp"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/selectPatientImages"
+            android:layout_marginTop="30dp"
+            android:textSize="@dimen/secondaryText"
+            android:textColor="@color/seperatorDark"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:orientation="horizontal"
+            android:weightSum="1"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/text_area_border"
+            >
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/bottomSheet_addPatient_imgLV"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:layout_weight="1"
+
+                />
+
+            <RelativeLayout
+                android:id="@+id/bottomSheet_addPatient_addImgBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_margin="10dp"
+                >
+
+                <ImageView
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/ic_add_outline" />
+
+            </RelativeLayout>
+
+
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/bottomSheet_addPatient_submitBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/submit"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="30dp"
+            />
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

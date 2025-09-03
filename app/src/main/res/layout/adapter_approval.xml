@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    >
+
+    <TextView
+        android:id="@+id/approvalAdapter_customerNameTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/SecondaryText"
+        android:text="@string/dummyText"
+        android:padding="10dp"
+        />
+
+    <TextView
+        android:id="@+id/approvalAdapter_weightTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/SecondaryText"
+        android:gravity="center"
+        android:text="@string/dummyText"
+        android:padding="10dp"
+        android:layout_alignParentEnd="true"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/seperator"
+        android:layout_below="@id/approvalAdapter_customerNameTV"
+        />
+
+    <TextView
+        android:id="@+id/approvalAdapter_returnBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:background="@drawable/button_style_accent"
+        android:text="@string/returns"
+        android:textColor="@color/textPrimary"
+        android:textSize="@dimen/secondaryText"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:layout_below="@id/approvalAdapter_customerNameTV"
+        android:layout_margin="10dp"
+        android:layout_toStartOf="@id/approvalAdapter_saleBtn"
+        />
+
+    <TextView
+        android:id="@+id/approvalAdapter_saleBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:background="@drawable/button_style_primary"
+        android:text="@string/sale"
+        android:textColor="@color/textLight"
+        android:textSize="@dimen/secondaryText"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:layout_below="@id/approvalAdapter_customerNameTV"
+        android:layout_margin="10dp"
+        android:layout_alignParentEnd="true"
+        />
+
+
+
+</RelativeLayout>
+
+

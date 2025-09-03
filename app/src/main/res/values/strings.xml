@@ -1,0 +1,290 @@
+<resources>
+
+
+    <string name="dummyText">Dummy Text</string>
+
+    <!--LOGIN-->
+    <string name="enterContact">Contact Number</string>
+    <string name="enterPassowrd">Password</string>
+    <string name="login">Login</string>
+    <string name="forgotPassword">Forgot Password?</string>
+    <string name="register">Register Yourself</string>
+    <!--LOGIN-->
+
+    <!--BOTTOM NAVIGATION-->
+    <string name="dashboard">Dashboard</string>
+    <string name="stock">Stock</string>
+    <string name="customer">Customer</string>
+    <string name="sale">Sale</string>
+    <!--BOTTOM NAVIGATION-->
+
+    <!--SIDE NAVIGATION-->
+    <string name="orderBook">Order Book</string>
+    <string name="addStock">Add Stock</string>
+    <string name="notificationSettings">Settings</string>
+    <string name="printerSettings">Printer Settings</string>
+    <string name="quickSale">Quick Sale</string>
+    <string name="treatmentPlans">Treatment Plans</string>
+    <string name="logout">Logout</string>
+    <string name="syncData">Sync Data</string>
+    <string name="master">Master</string>
+    <string name="report">Report</string>
+    <string name="saleReport">Sale Report</string>
+    <string name="yearlySaleReport">Yearly Sale Report</string>
+    <string name="employeeSaleReport">Employee Sale Report</string>
+    <!--SIDE NAVIGATION-->
+
+    <!--STOCK MENU-->
+    <string name="edit">Edit</string>
+    <!--STOCK MENU-->
+
+    <!--SALE-->
+    <string name="productDetails">Product Details</string>
+    <string name="productCode">Product Code</string>
+    <string name="productName">Product Name</string>
+    <string name="productRate">Product Rate</string>
+    <string name="productCategory">Product Category</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="rate">Rate</string>
+    <string name="makingCharges">Making Charges</string>
+    <string name="code">Code</string>
+    <string name="actualWeight">Actual Weight</string>
+    <string name="saleWeight">Sale Weight</string>
+    <string name="difference">(Diff)</string>
+    <string name="available">Available</string>
+    <string name="priceCalculator">Price Calculator</string>
+    <string name="allProducts">All Products</string>
+    <string name="walk_in">Walk in customer</string>
+    <string name="saleDetails">Sale Details</string>
+    <string name="printReceipt">Print Receipt</string>
+    <string name="cart">Cart</string>
+    <string name="minus">-</string>
+    <string name="plus">+</string>
+    <!--SALE-->
+
+    <!--FILTER OPTIONS-->
+    <string name="favourite">Favourite</string>
+    <string name="brands">Brands</string>
+    <string name="categories">Categories</string>
+    <!--FILTER OPTIONS-->
+
+    <!--COMMON-->
+    <string name="rupee">\u20B9</string>
+    <string name="error">Error!</string>
+    <string name="connect">Connect</string>
+    <string name="printerNotConnectedMsg">Printer not connected, Please connect to printer for printing receipts.</string>
+    <string name="slowInternetMsg">Slow internet connection.</string>
+    <string name="noInternetMsg">No internet connection found</string>
+    <string name="weight_gm">Weight (GM)</string>
+    <string name="quantity">Quantity</string>
+    <string name="qty">Qty</string>
+    <string name="discount">Discount</string>
+    <string name="sNo">S. No</string>
+    <string name="remark">Remark</string>
+    <string name="Total">Total</string>
+    <string name="pay">Pay</string>
+    <string name="gms">&#160;Gms</string>
+    <string name="approval">Approval</string>
+    <string name="submit">Submit</string>
+    <string name="deleteProduct">Delete Product</string>
+    <string name="required">Required Field</string>
+    <string name="invalidInput">Invalid Input</string>
+    <string name="mandatoryField">This is a mandatory field</string>
+    <string name="returns">Return</string>
+    <string name="logoutMsg">Are you sure you want to logout?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="autocompleteHint">Customer Name or Contact Number</string>
+    <string name="success">Success</string>
+    <string name="failed">Failed</string>
+    <string name="successful">Successful</string>
+    <string name="ok">OK</string>
+    <string name="searchCustomer">Search Customer</string>
+    <string name="pending">Pending</string>
+    <string name="viewAll">View All</string>
+    <string name="empty" />
+    <string name="customerDetailsMandatory">Customer details are required</string>
+    <string name="searchByWeightOrId">Search By Weight or ID </string>
+    <string name="pleaseSelectProducts">Please select atleast one product. </string>
+    <string name="doubleBackToExit"> Please click BACK again to exit </string>
+    <string name="copyDeviceId"> Copy Device ID </string>
+    <string name="enterDeviceId"> Enter Device ID </string>
+    <string name="name"> Name </string>
+    <string name="size"> Size </string>
+    <string name="units"> Units </string>
+    <string name="checkout"> Checkout </string>
+    <!--COMMON-->
+
+    <!--ADD CUSTOMER-->
+    <string name="addCustomer">Add Customer</string>
+    <string name="addNewCustomer">Add New Customer</string>
+    <string name="nameHint">Enter name</string>
+    <string name="contactHint">Enter contact number</string>
+    <string name="addressHint">Enter address</string>
+    <string name="panHint">Enter PAN</string>
+    <!--ADD CUSTOMER-->
+
+    <!--ORDER BOOK-->
+    <string name="orderTitle">Order Title</string>
+    <string name="orderDesc">Order Description</string>
+    <string name="deliveryDate">Delivery Date</string>
+    <string name="delivery">Delivery</string>
+    <string name="order">Order</string>
+    <string name="orderDate">Order Date</string>
+    <string name="orderStatus">Order Status</string>
+    <string name="placeOrder">Place Order</string>
+
+    <!--SEND MESSAGE-->
+    <string name="enterCustomerNameOrNumber">Enter Customer Name Or Number</string>
+    <string name="sendMessage">Send Message</string>
+    <string name="send">Send</string>
+    <!--SEND MESSAGE-->
+
+    <!--CUSTOMER DETAILS-->
+    <string name="customerDetails">Customer Details</string>
+    <!--CUSTOMER DETAILS-->
+
+    <!--DASHBOARD-->
+    <string name="pendingOrders">Pending Orders</string>
+    <string name="today">Today</string>
+    <string name="thisMonth">This Month</string>
+    <string name="totalSale">Total Sale</string>
+    <!--DASHBOARD-->
+
+    <!--CHECKOUT-->
+    <string name="change">Change</string>
+    <string name="amtReceived">Amt. Received</string>
+    <string name="totalDisc">Total Discount : </string>
+    <!--CHECKOUT-->
+
+    <!--CONTENT DESCRIPTION-->
+    <string name="icon">Icon</string>
+    <!--CONTENT DESCRIPTION-->
+
+    <!--ADD STOCK-->
+    <string name="newProductId">New Product ID</string>
+    <string name="purchasedBy">Purchased By</string>
+    <string name="selectVariant">Select Variant</string>
+    <!--ADD STOCK-->
+
+    <!--ADD PRODUCT-->
+    <string name="addProduct">Add Product</string>
+    <string name="enterProductName">Enter Product Name</string>
+    <string name="enterProductCode">Enter Product Code</string>
+    <string name="enterProductBarCode">Enter Product Bar Code</string>
+    <string name="enterProductPrice">Enter Product Price</string>
+    <string name="enterProductQty">Enter Product Qty</string>
+    <string name="enterProductSize">Enter Product Size</string>
+    <string name="selectCategory">Select Category</string>
+    <string name="selectBrand">Select Brand</string>
+    <string name="discountCategoryCB">Apply same discount to all other variants of this product?</string>
+    <string name="updateDiscountMsg">Update same discount to all other variants of this product?</string>
+    <string name="discType">Disc. Type</string>
+    <string name="editDiscount">Edit Discount</string>
+    <!--ADD PRODUCT-->
+
+    <!--ADD VARIANT-->
+    <string name="addVariant">Add Variant</string>
+    <string name="editVariant">Edit Variant</string>
+    <string name="enterVariantName">Enter Variant Name</string>
+    <string name="enterVariantPrice">Enter Variant Price</string>
+    <string name="enterVariantSize">Enter Variant Size</string>
+    <string name="enterVariantBarCode">Enter Variant Bar Code</string>
+    <!--ADD VARIANT-->
+
+    <!--ADD PATIENTS-->
+    <string name="patients">Patients</string>
+    <string name="addPatient">Add Patient</string>
+    <string name="addPatientHistory">Add Patient History</string>
+    <string name="enterPatientName">Enter Patient Name</string>
+    <string name="enterAge">Enter Age</string>
+    <string name="selectGender">Select Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="selectTreatment">Select Treatment</string>
+    <string name="selectStartDate">Select Start Date</string>
+    <string name="selectPatientImages">Select Patient Images</string>
+    <string name="enterPatientRemark">Patient Remark</string>
+    <string name="patientHealthCondition">Patient Health Conditions</string>
+    <string name="startDate">Start Date</string>
+    <string name="yrs">Yrs</string>
+    <string name="treatmentHistory">Treatment History</string>
+    <string name="treatments">Treatments</string>
+    <string name="treatmentProducts">Treatment Products</string>
+    <string name="patientLocation">Patient Location</string>
+    <string name="treatmentDuration">Treatment Duration</string>
+    <!--ADD PATIENTS-->
+
+    <!--ADD PATIENT HISTORY-->
+    <string name="selectDate">Select Date</string>
+    <string name="followupDate">Follow-up Date</string>
+    <string name="productsGiven">Products Given</string>
+    <string name="patientRemark">Patient\'s Remark</string>
+    <!--ADD PATIENT HISTORY-->
+
+    <!--ADD MASTER-->
+    <string name="addCategory">Add Category</string>
+    <string name="enterCategoryName">Enter Category Name</string>
+    <string name="addBrand">Add Brand</string>
+    <string name="enterBrandName">Enter Brand Name</string>
+    <string name="addTreatment">Add Treatment</string>
+    <string name="enterTreatmentName">Enter Treatment Name</string>
+    <string name="addTreatmentProduct">Add Treatment Product</string>
+    <string name="confirmation">Confirmation</string>
+    <string name="editMaster">Edit Master</string>
+    <string name="enterNewName">Enter New Name</string>
+    <!--ADD MASTER-->
+
+    <!--SALE REPORT-->
+    <string name="oneW">1 W</string>
+    <string name="oneM">1 M</string>
+    <string name="threeM">3 M</string>
+    <string name="sixM">6 M</string>
+    <string name="custom">Custom</string>
+    <string name="month">Month</string>
+    <string name="qty_amount">Qty / Amount</string>
+    <string name="currentYear">Current Year</string>
+    <string name="previousYear">Previous Year</string>
+    <string name="employeeName">Employee Name</string>
+    <!--SALE REPORT-->
+
+    <!--PRODUCTS-->
+    <string name="products"> Products </string>
+    <string name="barcode"> Barcode </string>
+    <string name="brand"> Brand </string>
+    <string name="price"> Price </string>
+    <string name="editProduct"> Edit Product </string>
+    <string name="variants"> Variants </string>
+    <!--PRODUCTS-->
+
+    <!--PRINTER SETTINGS-->
+    <string name="selectPrinterType"> Select Printer Type </string>
+    <array name="printerTypes">
+        <item>Bluetooth</item>
+        <item>USB</item>
+    </array>
+    <!--PRINTER SETTINGS-->
+
+    <string name="whatsappMsg">Dear %CustomerName%,\n\nThank you for trusting us with your skin/hair care journey at Avitha.\Here are the details of your treatment:\n\nAge: %Age%\n\nTreatment Type: %TreatmentType%\n\nDuration: %TreatmentDuration%\n\nProducts Provided: %Products%\n\n
+        We are delighted to let you know that the products used in your treatment are 100% organic.Please note that while the results may take time, they are genuine and long-lasting.\n\n
+        For consistent results:\n
+        1. Kindly share your progress photos with us at this number within 30 days.\n\n
+        2. Ensure you replenish the products once they are finished. Avoid any gaps in usage to maintain continuity and maximize benefits.\n\n
+        Thank you for choosing Avitha as your skincare partner. We are committed to supporting you throughout your journey to healthier, glowing skin/hair.\n\nWarm regards,\nTeam Avitha
+    </string>
+
+
+    <array name="orderStatus">
+        <item>Pending</item>
+        <item>Processing</item>
+        <item>Complete</item>
+    </array>
+
+    <array name="discountType">
+        <item>%</item>
+        <item>Flat (\u20B9)</item>
+    </array>
+
+
+</resources>

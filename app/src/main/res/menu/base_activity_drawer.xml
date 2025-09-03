@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_dashboard"
+            android:title="@string/dashboard" />
+
+        <item
+            android:id="@+id/nav_addStock"
+            android:icon="@drawable/ic_add_fill"
+            android:title="@string/addStock" />
+
+<!--        <item-->
+<!--            android:id="@+id/nav_settings"-->
+<!--            android:icon="@drawable/ic_settings"-->
+<!--            android:visible="true"-->
+<!--            android:title="@string/notificationSettings" />-->
+
+        <item
+            android:id="@+id/nav_printer"
+            android:icon="@drawable/ic_printer"
+            android:visible="true"
+            android:title="@string/printerSettings" />
+
+        <item
+            android:id="@+id/nav_sale"
+            android:icon="@drawable/ic_sale"
+            android:visible="true"
+            android:title="@string/quickSale" />
+
+        <item
+            android:id="@+id/nav_sendMessage"
+            android:icon="@drawable/ic_whatsapp"
+            android:title="@string/sendMessage" />
+
+<!--        <item-->
+<!--            android:id="@+id/nav_treatmentPlans"-->
+<!--            android:icon="@drawable/ic_treatment"-->
+<!--            android:title="@string/treatmentPlans" />-->
+
+        <item
+            android:id="@+id/nav_report"
+            android:title="@string/report"
+            android:icon="@drawable/ic_sale_report">
+            <menu>
+                <item
+                    android:id="@+id/profile_submenu_1"
+                    android:title="@string/saleReport" />
+                <item
+                    android:id="@+id/profile_submenu_2"
+                    android:title="@string/yearlySaleReport" />
+                <item
+                    android:id="@+id/profile_submenu_3"
+                    android:title="@string/employeeSaleReport" />
+            </menu>
+        </item>
+
+        <item
+            android:id="@+id/nav_master"
+            android:icon="@drawable/ic_master"
+            android:title="@string/master" />
+
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_logout"
+            android:title="@string/logout" />
+
+
+
+    </group>
+
+</menu>

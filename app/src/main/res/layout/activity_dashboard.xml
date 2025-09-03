@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Dashboard"
+    android:orientation="vertical"
+    android:weightSum="1"
+    >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/primary_gradient"
+        android:orientation="horizontal"
+        >
+
+        <ImageView
+            android:id="@+id/drawer_indicator"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:scaleType="centerInside"
+            android:background="@drawable/drawer_selector"
+            android:layout_centerVertical="true"
+            />
+
+        <TextView
+            android:id="@+id/dashboard_titleTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/primaryText"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="10dp"
+            android:textColor="@color/textLight"
+            android:text="@string/dashboard"
+            android:layout_toEndOf="@id/drawer_indicator"
+            android:layout_centerVertical="true"
+            />
+
+        <LinearLayout
+            android:id="@+id/dashboard_addBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:visibility="gone"
+            android:layout_marginEnd="10dp"
+            >
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_add_fill"
+                android:padding="10dp"
+                android:layout_gravity="end"
+                app:tint="@color/textLight" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/addPatient"
+                android:textSize="@dimen/primaryText"
+                android:textColor="@color/textLight"
+                android:layout_gravity="center_vertical"
+                />
+
+        </LinearLayout>
+
+
+    </RelativeLayout>
+
+    <androidx.drawerlayout.widget.DrawerLayout
+        android:id="@+id/drawer_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <FrameLayout
+            android:id="@+id/studentDashboard_frame"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            />
+
+
+<!--        <com.google.android.material.navigation.NavigationView-->
+<!--            android:id="@+id/nav_view"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:layout_gravity="start"-->
+<!--            android:fitsSystemWindows="true"-->
+<!--            app:itemTextColor="@color/textPrimary"-->
+<!--            app:itemHorizontalPadding="10dp"-->
+<!--            app:itemIconPadding="15dp"-->
+<!--            app:itemTextAppearance="@style/NavTextAppearance"-->
+<!--            app:menu="@menu/base_activity_drawer"-->
+<!--            app:itemIconTint="@color/textPrimary"-->
+<!--            app:headerLayout="@layout/nav_header">-->
+
+<!--        </com.google.android.material.navigation.NavigationView>-->
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_gravity="start"
+            android:fitsSystemWindows="true"
+            >
+
+            <include
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                layout="@layout/nav_header"
+                />
+
+            <ExpandableListView
+                android:id="@+id/nav_view"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                app:itemTextColor="@color/textPrimary"
+                app:itemHorizontalPadding="10dp"
+                app:itemIconPadding="15dp"
+                android:background="@color/white"
+                app:itemTextAppearance="@style/NavTextAppearance"
+                />
+
+        </LinearLayout>
+
+
+    </androidx.drawerlayout.widget.DrawerLayout>
+
+
+
+
+    <me.ibrahimsn.lib.SmoothBottomBar
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        app:backgroundColor="@color/colorPrimary"
+        app:menu="@menu/bottom_navigation"
+
+        />
+
+</LinearLayout>
+

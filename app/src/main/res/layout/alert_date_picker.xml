@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="30dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Period"
+            android:textSize="@dimen/primaryText"
+            android:textColor="@color/textPrimary"/>
+
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:orientation="horizontal"
+           android:weightSum="2"
+           android:layout_marginTop="@dimen/elementSpacing"
+           >
+
+           <com.google.android.material.textfield.TextInputLayout
+               android:id="@+id/datePickerAlert_startDateLay"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:hint="Start Date"
+               android:layout_marginBottom="20dp"
+               app:boxBackgroundColor="@color/transparent"
+               android:layout_weight="1"
+               android:layout_marginEnd="5dp"
+               >
+
+               <com.google.android.material.textfield.TextInputEditText
+                   android:id="@+id/datePickerAlert_startDateTV"
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:inputType="phone"
+                   />
+
+           </com.google.android.material.textfield.TextInputLayout>
+
+           <com.google.android.material.textfield.TextInputLayout
+               android:id="@+id/datePickerAlert_endDateLay"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:hint="End Date"
+               android:layout_marginBottom="20dp"
+               app:boxBackgroundColor="@color/transparent"
+               android:layout_weight="1"
+               android:layout_marginStart="5dp"
+               >
+
+               <com.google.android.material.textfield.TextInputEditText
+                   android:id="@+id/datePickerAlert_endDateTV"
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:inputType="phone"
+                   />
+
+           </com.google.android.material.textfield.TextInputLayout>
+
+
+       </LinearLayout>
+
+        <Button
+            android:id="@+id/datePickerAlert_submitBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/universalPadding"
+
+            android:textColor="@color/white"
+            android:text="@string/submit"
+            android:textSize="@dimen/primaryText"
+            android:layout_gravity="center"
+            />
+    </LinearLayout>
+</RelativeLayout>

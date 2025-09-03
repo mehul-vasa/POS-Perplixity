@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ProductDetailActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            >
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                style="@style/CustomCardView"
+                android:layout_margin="5dp"
+                >
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="2"
+                    >
+
+                    <ImageView
+                        android:id="@+id/productDetail_imageIV"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:adjustViewBounds="true"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/placeholder_image"
+                        android:minHeight="200dp"
+                        android:layout_weight="1.2"
+                        android:layout_marginEnd="5dp"
+                        />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        >
+
+                        <TextView
+                            android:id="@+id/productDetail_productNameTV"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="CH 101"
+                            style="@style/PrimaryText"
+                            android:textStyle="bold"
+
+                            />
+
+                        <TextView
+                            android:id="@+id/productDetail_categoryTV"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            tools:text="Category : Hair Care"
+                            style="@style/SecondaryText"
+                            app:drawableStartCompat="@drawable/ic_bullet_point"
+                            android:drawablePadding="5dp"
+                            android:padding="5dp"
+                            />
+
+                        <TextView
+                            android:id="@+id/productDetail_brandTV"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            tools:text="Brand : Avitha"
+                            style="@style/SecondaryText"
+                            app:drawableStartCompat="@drawable/ic_bullet_point"
+                            android:drawablePadding="5dp"
+                            android:padding="5dp"
+                            />
+
+                        <TextView
+                            android:id="@+id/productDetail_discountTypeTV"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="Discount : 10%"
+                            style="@style/SecondaryText"
+                            app:drawableStartCompat="@drawable/ic_bullet_point"
+                            android:drawablePadding="5dp"
+                            android:padding="5dp"
+                            />
+
+<!--                        <LinearLayout-->
+<!--                            android:id="@+id/productDetail_discountView"-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="match_parent"-->
+<!--                            android:orientation="horizontal"-->
+<!--                            >-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/productDetail_discountTV"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                tools:text="Discount : 10%"-->
+<!--                                style="@style/SecondaryText"-->
+<!--                                app:drawableStartCompat="@drawable/ic_bullet_point"-->
+<!--                                android:drawablePadding="5dp"-->
+<!--                                android:padding="5dp"-->
+<!--                                /><-->
+<!--                        -->
+<!--                            -->
+
+<!--                            <ImageView-->
+<!--                                android:id="@+id/productDetail_discountEditBtn"-->
+<!--                                android:layout_width="30dp"-->
+<!--                                android:layout_height="30dp"-->
+<!--                                android:src="@drawable/ic_edit"-->
+<!--                                android:padding="6dp"-->
+<!--                                app:tint="@color/textPrimary"-->
+<!--                                />-->
+
+<!--                        </LinearLayout>-->
+
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:paddingStart="@dimen/elementSpacing"
+            android:paddingEnd="@dimen/elementSpacing"
+            android:orientation="vertical"
+            android:layout_marginTop="@dimen/elementSpacing"
+            android:visibility="gone"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="@dimen/elementSpacing"
+                >
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/barcode"
+                    style="@style/SecondaryText"
+                    android:layout_weight="1"
+                    android:layout_gravity="center_horizontal"
+                    android:padding="5dp"
+                    />
+
+                <ImageView
+                    android:id="@+id/productDetail_barcodeDownloadBtn"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_pdf"
+                    app:tint="@color/textPrimary"
+                    android:layout_gravity="center_horizontal"
+                    android:padding="5dp"
+                    />
+
+            </LinearLayout>
+
+            <WebView
+                android:id="@+id/productDetail_barcodeIV"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:paddingStart="@dimen/elementSpacing"
+            android:paddingEnd="@dimen/elementSpacing"
+            android:orientation="vertical"
+            android:layout_marginTop="@dimen/elementSpacing"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="@dimen/elementSpacing"
+                >
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/variants"
+                    style="@style/PrimaryText"
+                    android:layout_weight="1"
+                    android:layout_gravity="center_horizontal"
+                    android:padding="5dp"
+                    />
+
+                <ImageView
+                    android:id="@+id/productDetail_addVariantBtn"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_add_fill"
+                    app:tint="@color/textPrimary"
+                    android:layout_gravity="center_horizontal"
+                    android:padding="5dp"
+                    />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="@dimen/elementSpacing"
+                android:weightSum="3"
+                >
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/name"
+                    style="@style/SecondaryText"
+                    android:layout_weight="0.9"
+                    android:layout_gravity="center_horizontal"
+                    android:padding="5dp"
+                    android:textStyle="bold"
+                    />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/size"
+                    style="@style/SecondaryText"
+                    android:layout_weight="0.5"
+                    android:layout_gravity="center_horizontal"
+                    android:padding="5dp"
+                    android:textStyle="bold"
+                    />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/price"
+                    style="@style/SecondaryText"
+                    android:layout_weight="0.6"
+                    android:layout_gravity="center_horizontal"
+                    android:padding="5dp"
+                    android:textStyle="bold"
+                    />
+
+                <TextView
+                    android:id="@+id/productDetail_tableHeader_discount"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:text="@string/discount"
+                    style="@style/SecondaryText"
+                    android:layout_weight="0.6"
+                    android:layout_gravity="center_horizontal"
+                    android:padding="5dp"
+                    android:textStyle="bold"
+                    />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    style="@style/SecondaryText"
+                    android:layout_weight="0.4"
+                    android:layout_gravity="center_horizontal"
+                    android:padding="5dp"
+                    android:textStyle="bold"
+                    />
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/productDetail_variantLV"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                tools:listitem="@layout/adapter_variants"
+                />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

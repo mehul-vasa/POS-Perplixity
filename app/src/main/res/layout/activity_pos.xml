@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".PosActivity">
+
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/pos_searchView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:visibility="gone"
+        app:queryHint="Search Product"
+        app:queryBackground="@color/transparent"
+        app:iconifiedByDefault="false"
+        app:tint="@color/textLight" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/pos_itemGrid"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorPrimary"
+        android:orientation="horizontal"
+        >
+
+        <EditText
+            android:layout_width="100dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:visibility="gone"
+            />
+
+        <LinearLayout
+            android:id="@+id/pos_customerLay"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/pos_customerNameTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/walk_in"
+                android:textAllCaps="true"
+                android:textColor="@color/textLight"
+                android:textSize="@dimen/primaryText" />
+
+            <TextView
+                android:id="@+id/pos_customerPhoneTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAllCaps="true"
+                android:textColor="@color/textLight"
+                android:textSize="@dimen/secondaryText"
+                tools:text="+91 9876543210" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="@color/seperator"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            />
+
+        <RelativeLayout
+            android:id="@+id/pos_saleBtn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.75"
+            android:layout_gravity="center_vertical"
+            android:padding="10dp"
+            >
+
+            <TextView
+                android:id="@+id/pos_totalHeadTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sale"
+                android:textSize="@dimen/primaryText"
+                android:textStyle="bold"
+                android:textColor="@color/textLight"
+                android:textAllCaps="true"
+                android:layout_centerVertical="true"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@id/pos_totalHeadTV"
+                android:orientation="vertical"
+                android:layout_marginStart="20dp"
+                >
+
+                <TextView
+                    android:id="@+id/pos_totalAmtTV"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="200 Rs."
+                    android:textSize="@dimen/secondaryText"
+                    android:textColor="@color/textLight"
+                    android:textAllCaps="true"
+                    />
+
+                <TextView
+                    android:id="@+id/pos_totalQtyTV"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="2 Items"
+                    android:textSize="@dimen/secondaryText"
+                    android:textColor="@color/textLight"
+                    android:textAllCaps="true"
+                    />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+<!--        <RelativeLayout-->
+<!--            android:id="@+id/pos_printBtn"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:layout_weight=".15"-->
+<!--            android:visibility="visible"-->
+<!--            >-->
+
+<!--            <ImageView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="match_parent"-->
+<!--                android:layout_centerInParent="true"-->
+<!--                android:src="@drawable/ic_printer"-->
+<!--                app:tint="@color/textLight" />-->
+
+<!--        </RelativeLayout>-->
+
+            <RelativeLayout
+                android:id="@+id/pos_cartBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:visibility="visible"
+                >
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/ic_cart"
+                    app:tint="@color/textLight" />
+
+            </RelativeLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

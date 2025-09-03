@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="@style/CustomCardView"
+    android:layout_margin="10dp"
+    android:padding="10dp"
+    android:id="@+id/treatmentListAdapter_viewHolder"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        >
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_weight="1"
+            >
+
+            <TextView
+                android:id="@+id/treatmentHistoryAdapter_visitDateTV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Visit Date 24-02-2024"
+                style="@style/SecondaryText"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                />
+
+            <TextView
+                android:id="@+id/treatmentHistoryAdapter_treatmentGivenTV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Treatment Given - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec laoreet diam eget arcu commodo, eget suscipit velit malesuada. Aliquam velit quam, feugiat non pellentesque a."
+                style="@style/SecondaryText"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                />
+
+            <TextView
+                android:id="@+id/treatmentHistoryAdapter_patientRemarkTV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Patient Remark - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec laoreet diam eget arcu commodo, eget suscipit velit malesuada. Aliquam velit quam, feugiat non pellentesque a."
+                style="@style/SecondaryText"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                />
+
+            <TextView
+                android:id="@+id/treatmentHistoryAdapter_remarkTV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Remark - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec laoreet diam eget arcu commodo, eget suscipit velit malesuada. Aliquam velit quam, feugiat non pellentesque a."
+                style="@style/SecondaryText"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                />
+
+
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="120dp"
+            android:layout_height="match_parent"
+            >
+
+            <ImageView
+                android:id="@+id/treatmentHistoryAdapter_shareBtn"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_share"
+                android:padding="5dp"
+                android:layout_alignParentEnd="true"
+                />
+
+            <ImageView
+                android:id="@+id/treatmentHistoryAdapter_imageIV"
+                android:layout_width="120dp"
+                android:layout_height="match_parent"
+                android:minHeight="130dp"
+                android:src="@drawable/placeholder_user"
+                android:padding="5dp"
+                android:layout_below="@id/treatmentHistoryAdapter_shareBtn"
+                />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+
+</androidx.cardview.widget.CardView>

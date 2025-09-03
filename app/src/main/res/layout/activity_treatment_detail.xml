@@ -1,0 +1,175 @@
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header CardView -->
+        <androidx.cardview.widget.CardView
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/CustomCardView"
+            android:layout_margin="10dp"
+            android:id="@+id/treatmentDetail_headerCard"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                >
+
+                <ImageView
+                    android:id="@+id/treatmentDetail_imageIV"
+                    android:layout_width="100dp"
+                    android:layout_height="match_parent"
+                    android:minHeight="130dp"
+                    android:src="@drawable/placeholder_image"
+                    android:scaleType="centerCrop"
+                    android:adjustViewBounds="true"
+                    />
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="match_parent"
+                    android:background="@color/seperator"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_marginStart="10dp"
+                    />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    >
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        >
+
+                        <TextView
+                            android:id="@+id/treatmentDetail_patientNameTV"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="Patient Name Here "
+                            style="@style/SecondaryText"
+                            android:paddingTop="5dp"
+                            android:paddingBottom="5dp"
+                            android:layout_toStartOf="@id/treatmentDetail_patientAgeTV"
+                            android:layout_alignParentStart="true"
+                            android:layout_marginEnd="10dp"
+                            />
+
+                        <ImageView
+                            android:id="@+id/treatmentDetail_patientGenderIV"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/ic_male"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            />
+
+                        <TextView
+                            android:id="@+id/treatmentDetail_patientAgeTV"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="64 Yrs"
+                            style="@style/SecondaryText"
+                            android:layout_centerVertical="true"
+                            android:layout_toStartOf="@id/treatmentDetail_patientGenderIV"
+                            />
+
+                    </RelativeLayout>
+
+                    <TextView
+                        android:id="@+id/treatmentDetail_treatmentNameTV"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        tools:text="Treatment Name Here"
+                        style="@style/SecondaryText"
+                        />
+
+                    <TextView
+                        android:id="@+id/treatmentDetail_treatmentDateTV"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        tools:text="Started On : 21-12-2024"
+                        style="@style/SecondaryText"
+                        />
+
+                    <TextView
+                        android:id="@+id/treatmentDetail_patientRemarkTV"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        tools:text="Patient Remark Here"
+                        style="@style/SecondaryText"
+                        />
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/treatmentHistory"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            style="@style/PrimaryText"
+            />
+
+        <!-- RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/treatmentDetail_recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="8dp" />
+
+
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/treatmentDetail_addBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="24dp"
+        app:srcCompat="@drawable/ic_add"
+        app:layout_behavior="com.google.android.material.behavior.HideBottomViewOnScrollBehavior" />
+
+
+
+
+
+<!--    <androidx.recyclerview.widget.RecyclerView-->
+<!--        android:id="@+id/treatmentPlans_lv"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:layout_marginTop="20dp"-->
+<!--        tools:listitem="@layout/adapter_treatment_plan_list" />-->
+
+<!--    <com.google.android.material.floatingactionbutton.FloatingActionButton-->
+<!--        android:id="@+id/treatmentPlans_addBtn"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_gravity="bottom|end"-->
+<!--        android:layout_margin="24dp"-->
+<!--        app:srcCompat="@drawable/ic_add"-->
+<!--        app:layout_behavior="com.google.android.material.behavior.HideBottomViewOnScrollBehavior" />-->
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

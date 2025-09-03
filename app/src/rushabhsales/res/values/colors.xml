@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6AA88B</color>
+    <color name="colorPrimaryDark">#FF6AA88B</color>
+    <color name="colorAccent">#FFEEAD</color>
+
+    <color name="icon">#000</color>
+
+    <color name="textPrimary">#000</color>
+    <color name="textAccent">#f43d7a</color>
+    <color name="textLight">#fff</color>
+    <color name="textDefault">#575555</color>
+
+</resources>

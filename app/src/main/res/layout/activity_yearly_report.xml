@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".reports.SaleReport"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+
+
+        <com.github.mikephil.charting.charts.LineChart
+            android:id="@+id/saleChart"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="@dimen/elementSpacing"
+            android:layout_marginStart="@dimen/universalPadding"
+            android:layout_marginEnd="@dimen/universalPadding"
+            />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/saleDetails"
+            style="@style/PrimaryText"
+            android:textColor="@color/textLight"
+            android:layout_marginTop="@dimen/universalPadding"
+            android:background="@color/colorPrimary"
+            android:padding="15dp"
+            />
+
+        <LinearLayout
+            android:id="@+id/saleReport_detail_listView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_margin="@dimen/elementSpacing"
+            >
+
+            <LinearLayout
+                android:id="@+id/saleAdapter_headerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="1.10"
+                >
+
+
+                <TextView
+                    android:id="@+id/saleAdapter_productNameTV"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/SecondaryText"
+                    android:layout_weight="0.75"
+                    android:gravity="start"
+                    android:text="@string/month"
+                    />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.35"
+                    android:weightSum="2"
+                    >
+
+                    <TextView
+                        android:id="@+id/saleAdapter_cyProductQtyTV"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/SecondaryText"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:text="@string/currentYear"
+                        />
+
+                    <TextView
+                        android:id="@+id/saleAdapter_pyProductQtyTV"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        style="@style/SecondaryText"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:text="@string/previousYear"
+                        />
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/saleReport_detailList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="true"
+                />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

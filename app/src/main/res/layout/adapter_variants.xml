@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/studentFeesAdapter"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+
+        >
+
+        <TextView
+            android:id="@+id/adapter_variant_nameTV"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:text="@string/name"
+            style="@style/SecondaryText"
+            android:layout_weight="0.9"
+            android:layout_gravity="center_vertical"
+            android:padding="5dp"
+            android:gravity="center_vertical"
+            />
+
+        <TextView
+            android:id="@+id/adapter_variant_sizeTV"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:text="@string/size"
+            style="@style/SecondaryText"
+            android:layout_weight="0.5"
+            android:layout_gravity="center_vertical"
+            android:padding="5dp"
+            android:gravity="center_vertical"
+            />
+
+        <TextView
+            android:id="@+id/adapter_variant_priceTV"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:text="@string/price"
+            style="@style/SecondaryText"
+            android:layout_weight="0.6"
+            android:layout_gravity="center_vertical"
+            android:padding="5dp"
+            android:gravity="center_vertical"
+            />
+
+        <TextView
+            android:id="@+id/adapter_variant_discountTV"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            tools:text="12%"
+            style="@style/SecondaryText"
+            android:layout_weight="0.5"
+            android:layout_gravity="center_vertical"
+            android:padding="5dp"
+            android:gravity="center_vertical"
+            />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.5"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            >
+
+            <ImageView
+                android:id="@+id/adapter_variant_barcodeBtn"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_barcode"
+                android:padding="8dp"
+                android:layout_weight="1"
+                app:tint="@color/textPrimary"
+                tools:ignore="NestedWeights" />
+
+            <ImageView
+                android:id="@+id/adapter_variant_editBtn"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_edit"
+                android:padding="8dp"
+                android:layout_weight="1"
+                app:tint="@color/textPrimary" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

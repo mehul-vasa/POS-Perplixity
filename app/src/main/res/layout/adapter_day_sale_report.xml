@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/saleAdapter_headerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="1.5"
+        android:padding="10dp"
+        >
+
+        <TextView
+            android:id="@+id/saleAdapter_serialNoTV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/SecondaryText"
+            android:layout_weight="0.45"
+            tools:text="1"
+            />
+
+        <TextView
+            android:id="@+id/saleAdapter_productNameTV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/SecondaryText"
+            android:layout_weight="0.25"
+            android:gravity="start"
+            android:text="Product Name Here"
+            />
+
+        <TextView
+            android:id="@+id/saleAdapter_productQtyTV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/SecondaryText"
+            android:layout_weight="0.4"
+            android:gravity="center"
+            tools:text="1"
+            />
+
+        <TextView
+            android:id="@+id/saleAdapter_amountTV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/SecondaryText"
+            android:layout_weight="0.4"
+            android:gravity="center"
+            tools:text="Rs. 100"
+            />
+
+        <ImageView
+            android:id="@+id/saleAdapter_menuBtn"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/ic_menu_vertical"
+            android:layout_gravity="center"
+            />
+
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/saleAdapter_detailsView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/SecondaryText"
+        android:padding="10dp"
+        android:visibility="gone"
+        android:text="@string/dummyText"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/seperator"
+        />
+
+</LinearLayout>
+
+
